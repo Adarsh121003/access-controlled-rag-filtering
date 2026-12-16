@@ -1,0 +1,7 @@
+acl,selectivity,n_queries,filter_calls_p50,filter_calls_p95,share_of_corpus_p50,no_filter_ms_mean,always_true_filter_ms_mean
+clustered,0.5,300,468,652,0.0166,0.308,0.357
+clustered,0.1,300,1782,2836,0.0631,0.308,0.357
+clustered,0.01,300,9800,19910,0.3472,0.308,0.357
+scattered,0.5,300,488,619,0.0173,0.308,0.357
+scattered,0.1,300,2050,2459,0.0726,0.308,0.357
+scattered,0.01,300,14240,15932,0.5045,0.308,0.357

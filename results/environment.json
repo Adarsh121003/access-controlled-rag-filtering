@@ -1,0 +1,50 @@
+{
+  "cpu": "11th Gen Intel(R) Core(TM) i7-1185G7 @ 3.00GHz",
+  "cpu_threads": 8,
+  "ram_gb": 30.7,
+  "os": "Linux-7.0.0-44-generic-x86_64-with-glibc2.39",
+  "python": "3.11.9",
+  "packages": {
+    "numpy": "2.4.6",
+    "hnswlib": "0.8.0",
+    "scipy": "1.17.1",
+    "pandas": "3.1.2"
+  },
+  "ollama": "0.18.2",
+  "embed_model": "nomic-embed-text",
+  "model_digests": {
+    "nomic-embed-text:latest": "0a109f422b47"
+  },
+  "n_chunks": 28227,
+  "dim": 768,
+  "k": 5,
+  "hnsw": {
+    "M": 16,
+    "ef_construction": 200,
+    "seed": 42,
+    "build_seconds": 3.7,
+    "space": "cosine"
+  },
+  "ef_search_main": 100,
+  "ef_search_sweep": [
+    20,
+    50,
+    200,
+    400
+  ],
+  "overfetch_n": [
+    20,
+    100,
+    500
+  ],
+  "search_threads": 1,
+  "warmup_queries": 20,
+  "method_order": "shuffled per query, seed 42",
+  "timed": "search call only; query embedding and permission-mask building excluded",
+  "embedding_seconds": {
+    "key": "f98895688c41fc0e",
+    "n": 28227,
+    "dim": 768,
+    "train_seconds_this_run": 5522.6
+  }
+}

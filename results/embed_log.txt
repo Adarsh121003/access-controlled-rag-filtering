@@ -1,0 +1,26 @@
+shard 1/25: 1024 chunks in 265s, 3.9 chunks/s, about 105 min left
+shard 2/25: 1024 chunks in 299s, 3.6 chunks/s, about 107 min left
+shard 3/25: 1024 chunks in 233s, 3.9 chunks/s, about 96 min left
+shard 4/25: 1024 chunks in 229s, 4.0 chunks/s, about 89 min left
+shard 5/25: 1024 chunks in 231s, 4.1 chunks/s, about 83 min left
+shard 6/25: 1024 chunks in 239s, 4.1 chunks/s, about 78 min left
+shard 7/25: 1024 chunks in 230s, 4.2 chunks/s, about 73 min left
+shard 8/25: 1024 chunks in 195s, 4.3 chunks/s, about 67 min left
+shard 9/25: 1024 chunks in 194s, 4.4 chunks/s, about 62 min left
+shard 10/25: 1024 chunks in 199s, 4.4 chunks/s, about 57 min left
+shard 11/25: 1024 chunks in 195s, 4.5 chunks/s, about 52 min left
+shard 12/25: 1024 chunks in 215s, 4.5 chunks/s, about 48 min left
+shard 13/25: 1024 chunks in 210s, 4.5 chunks/s, about 44 min left
+shard 14/25: 1024 chunks in 211s, 4.6 chunks/s, about 40 min left
+shard 15/25: 1024 chunks in 209s, 4.6 chunks/s, about 36 min left
+shard 16/25: 1024 chunks in 222s, 4.6 chunks/s, about 32 min left
+shard 17/25: 1024 chunks in 217s, 4.6 chunks/s, about 29 min left
+shard 18/25: 1024 chunks in 218s, 4.6 chunks/s, about 25 min left
+shard 19/25: 1024 chunks in 228s, 4.6 chunks/s, about 21 min left
+shard 20/25: 1024 chunks in 221s, 4.6 chunks/s, about 18 min left
+shard 21/25: 1024 chunks in 220s, 4.6 chunks/s, about 14 min left
+shard 22/25: 1024 chunks in 236s, 4.6 chunks/s, about 10 min left
+shard 23/25: 1024 chunks in 218s, 4.6 chunks/s, about 6 min left
+shard 24/25: 1024 chunks in 217s, 4.6 chunks/s, about 3 min left
+shard 25/25: 742 chunks in 171s, 4.6 chunks/s, about 0 min left
+saved emb.npy: (28227, 768)
